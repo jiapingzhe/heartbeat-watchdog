@@ -45,7 +45,7 @@ quiet until you remove it.
 ## Install
 
 ```bash
-pip install heartbeat-watchdog
+pip install git+https://github.com/jiapingzhe/heartbeat-watchdog.git
 # or, from a checkout:
 pip install .
 ```
